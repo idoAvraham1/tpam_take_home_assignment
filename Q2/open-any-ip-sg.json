@@ -1,0 +1,46 @@
+{
+    "SecurityGroups": [
+        {
+            "GroupId": "sg-0f6680927e9e228a5",
+            "IpPermissionsEgress": [
+                {
+                    "IpProtocol": "-1",
+                    "UserIdGroupPairs": [],
+                    "IpRanges": [
+                        {
+                            "CidrIp": "0.0.0.0/0"
+                        }
+                    ],
+                    "Ipv6Ranges": [],
+                    "PrefixListIds": []
+                }
+            ],
+            "VpcId": "vpc-0fa94c0e3f5347d5c",
+            "SecurityGroupArn": "arn:aws:ec2:us-east-1:833026294782:security-group/sg-0f6680927e9e228a5",
+            "OwnerId": "833026294782",
+            "GroupName": "open-any-ip-sg",
+            "Description": "Allow HTTPS (443/tcp) from any IPv4 and IPv6 address",
+            "IpPermissions": [
+                {
+                    "IpProtocol": "tcp",
+                    "FromPort": 443,
+                    "ToPort": 443,
+                    "UserIdGroupPairs": [],
+                    "IpRanges": [
+                        {
+                            "Description": "Any IPv4",
+                            "CidrIp": "0.0.0.0/0"
+                        }
+                    ],
+                    "Ipv6Ranges": [
+                        {
+                            "Description": "Any IPv6",
+                            "CidrIpv6": "::/0"
+                        }
+                    ],
+                    "PrefixListIds": []
+                }
+            ]
+        }
+    ]
+}

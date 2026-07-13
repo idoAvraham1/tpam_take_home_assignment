@@ -1,0 +1,54 @@
+{
+  "ScanTimestampUTC": "2026-07-13T10:34:03Z",
+  "RegionsScanned": [
+    "us-east-1"
+  ],
+  "TotalFindings": 2,
+  "Summary": {
+    "HIGH": 1,
+    "MEDIUM": 1
+  },
+  "Findings": [
+    {
+      "InstanceId": "i-0fde32fee25d6b80a",
+      "InstanceName": "imds-high-demo",
+      "Region": "us-east-1",
+      "State": "running",
+      "HttpTokens": "optional",
+      "HttpEndpoint": "enabled",
+      "PublicIpAddress": "54.167.110.229",
+      "PubliclyExposed": true,
+      "OpenSecurityGroups": [
+        {
+          "GroupId": "sg-0f6680927e9e228a5",
+          "GroupName": "open-any-ip-sg"
+        }
+      ],
+      "AllSecurityGroups": [
+        {
+          "GroupId": "sg-0f6680927e9e228a5",
+          "GroupName": "open-any-ip-sg"
+        }
+      ],
+      "RiskLevel": "HIGH"
+    },
+    {
+      "InstanceId": "i-02b7bb288346dd2df",
+      "InstanceName": "imdsv1-demo",
+      "Region": "us-east-1",
+      "State": "running",
+      "HttpTokens": "optional",
+      "HttpEndpoint": "enabled",
+      "PublicIpAddress": "52.91.129.142",
+      "PubliclyExposed": false,
+      "OpenSecurityGroups": [],
+      "AllSecurityGroups": [
+        {
+          "GroupId": "sg-0d048f633f2a31e3e",
+          "GroupName": "smb-specific-ip-sg"
+        }
+      ],
+      "RiskLevel": "MEDIUM"
+    }
+  ]
+}
